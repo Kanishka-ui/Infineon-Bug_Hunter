@@ -1,0 +1,6 @@
+ID,Context,Code
+101,Force voltage with range violation,"rdi.dc().pin(""P1"").vForceRange(30 V).vForce(32 V).execute();"
+102,Typo in function name,"rdi.dc().pin(""P2"").reeadCurrent().execute();"
+103,Correct usage example,"rdi.dc().pin(""P3"").vForceRange(30 V).vForce(15 V).execute();"
+104,Wrong method order,"rdi.dc().pin(""P4"").vForce(5 V).vForceRange(10 V).execute();"
+105,Wrong parameter type,"rdi.smartVec(""vec1"").repeat(3.5).execute();"

@@ -1,0 +1,15 @@
+
+# Core Dependencies
+groq
+flask
+python-dotenv
+requests
+
+# MCP Server & Vector Search
+fastmcp
+llama-index==0.10.60
+llama-index-embeddings-huggingface
+llama-index-core
+
+# Compatibility Fixes
+tf-keras  # Required for Transformers compatibility

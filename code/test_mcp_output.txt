@@ -1,0 +1,61 @@
+﻿=== MCP Server Connectivity Test ===
+1. Connecting to SSE endpoint...
+   Got endpoint: http://127.0.0.1:8003/messages/?session_id=b459a1bd902c43e3b2f0ee98dd372a6e
+d:\TY_SEM_II\Infen
+ion_2\venv\Scripts
+\python.exe : 
+Traceback (most 
+recent call last):
+At line:1 char:1
++ d:\TY_SEM_II\Inf
+enion_2\venv\Scrip
+ts\python.exe 
+Code\test_mcp.py 
+2>&1 ...
++ ~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInf 
+   o          :   
+  NotSpecified:   
+  (Traceback (    
+most recent c    
+all last)::St    
+ring) [], Rem    
+oteException
+    + FullyQualif 
+   iedErrorId :   
+  NativeCommand   
+ Error
+ 
+  File "D:\TY_SEM_
+II\Infenion_2\Code
+\test_mcp.py", 
+line 35, in 
+<module>
+    print("   SSE 
+Connection: 
+PASSED \u2705")
+  File "C:\Users\n
+itin\AppData\Local
+\Programs\Python\P
+ython312\Lib\encod
+ings\cp1252.py", 
+line 19, in encode
+    return codecs.
+charmap_encode(inp
+ut,self.errors,enc
+oding_table)[0]
+           ^^^^^^^
+^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^
+UnicodeEncodeError
+: 'charmap' codec 
+can't encode 
+character 
+'\u2705' in 
+position 26: 
+character maps to 
+<undefined>
